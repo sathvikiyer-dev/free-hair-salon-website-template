@@ -2,9 +2,9 @@
 
 Slide the scissors along a real braid, see what that many inches costs, and cut it. A one-page website for a hair salon in plain HTML, with no framework and nothing to build. Free for personal and client sites.
 
-**[Live preview](https://symmytech.online/demo/salons/)** · **[Download the ZIP](../../archive/refs/heads/main.zip)** · **[More templates](https://symmytech.online/templates/)**
+**[Live preview](https://pagecrate-templates.github.io/hair-salon-website/)** · **[Download the ZIP](../../archive/refs/heads/main.zip)** · **[More templates](https://pagecrate-templates.github.io/)**
 
-[![First screen: a braid across the page and a hand holding scissors to it](screenshots/desktop.jpg)](https://symmytech.online/demo/salons/)
+[![First screen: a braid across the page and a hand holding scissors to it](screenshots/desktop.jpg)](https://pagecrate-templates.github.io/hair-salon-website/)
 
 ## What's on the page
 
@@ -14,7 +14,7 @@ Slide the scissors along a real braid, see what that many inches costs, and cut 
 - The stylists, the price list, a review (marked as a sample) and opening hours
 - A booking form that already knows the inches, the stylist and the mood
 
-[![Four dyed braids with the roots growing in](screenshots/colors.jpg)](https://symmytech.online/demo/salons/#color)
+[![Four dyed braids with the roots growing in](screenshots/colors.jpg)](https://pagecrate-templates.github.io/hair-salon-website/#color)
 
 ![Four screens of the site on a phone](screenshots/phone.jpg)
 
@@ -49,9 +49,9 @@ screenshots/    pictures for this README, not needed on your site
 
 ## More templates
 
-- Roofing, heating and air, plumbing, remodeling, house cleaning, dental, med spa and chiropractic, each with its own design and a live preview: [$29 each](https://symmytech.online/templates/)
+- Roofing, heating and air, plumbing, remodeling, house cleaning, dental, med spa and chiropractic, each with its own design and a live preview: [$29 each](https://pagecrate-templates.github.io/#local)
 - [All nine as a bundle, $79](https://sathvik646.gumroad.com/l/lupae)
-- [3D home builder site, $49](https://sathvik646.gumroad.com/l/3d-home-builder): a 3D house that builds itself as visitors scroll ([live preview](https://symmytech.online/demo/home-builder/))
+- [3D home builder site, $49](https://sathvik646.gumroad.com/l/3d-home-builder): a 3D house that builds itself as visitors scroll ([live preview](https://pagecrate-templates.github.io/3d-home-builder/))
 
 ## Licence
 
